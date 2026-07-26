@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>To Do List</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <h1 id="label">Welcome to the to-do list.👋</h1>
+        <p class="task-info">You have <span id="taskCount">0</span> tasks to complete today.</p>
+        <div class="task-container">
+        <input type="text" id="taskInput" placeholder="What do you want to do today?">
+        <button type="button" class="addBtn" id="addBtn">Add Task ➕</button>
+        </div>
+
+        <div class="bigCard">
+
+        <div class="totalCard">
+            <p class="totalCardCount" id="totalCardCount">0</p>
+            <p class="total">Total Tasks</p>
+        </div>
+
+        <div class="completedCard">
+            <p class="completedCardCount" id="completedCardCount">0</p>
+            <p class="completed">Completed Tasks</p>
+        </div>
+
+        <div class="incompleteCard">
+            <p class="incompleteCardCount" id="incompleteCardCount">0</p>
+            <p class="incomplete">Incomplete Tasks</p>
+        </div>
+
+        <div class="messageCard">
+            <p class = "message" id="message"></p>
+            <p class = "messageTwo">Messages</p>
+        </div>
+        </div>
+
+
+
+
+        <div class="task-cards">
+            <ul id="taskList"></ul>
+        </div>
+
+        <p class ="myName">Made with ❤️ by <span>Fatima</span></p>
+
+        <script src="script.js"></script>
+    </body>
+</html>

@@ -1,0 +1,211 @@
+/* I used artificial intelligence to find the names of these colors because I'm not good at choosing colors. */
+
+h1{
+    font-size: 20px;
+    margin-left: 20px;
+    color: black;
+}
+.task-info{
+    font-size: 10px;
+    margin-left: 20px;
+    margin-top: -8px;
+    color: gray;
+}
+span{
+    font-weight: bold;
+    padding: 5px;
+}
+.task-container{
+    margin-left: 20px;
+    border-radius: 9px;
+    background-color: white;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+    border: 1.5px solid #EAEAEA;
+    margin-top: 30px;
+    width: 1030px;
+    height: 60px;
+}
+input[type="text"]{
+    width: 875px;
+    height: 42px;
+    margin-left: 14px;
+    margin-top: 8px;
+    border-radius: 10px;
+    border: 1px solid #EAEAEA;
+    padding-left: 10px;
+}
+body{
+    font-family: Arial;
+    color: #fbfafa;
+}
+.addBtn{
+    width: 100px;
+    height: 40px;
+    margin-left: 8px;
+    margin-top: 7px;
+    border-radius: 5px;
+    background-color: #6D28D9;
+    color: white;
+    border: none;
+}.addBtn:hover{
+    background-color: #4a1998;
+}
+
+.bigCard{
+    display: flex;
+    flex-direction: row;
+}
+.totalCard{
+    color: rgb(0, 0, 0);
+    margin-left: 85px;
+    margin-top: 15px;
+    border-radius: 11px;
+    background-color: white;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+    border: 1px solid #EAEAEA;
+    height: 95px;
+    width: 210px;
+    display: flex;
+    flex-direction: column;
+}
+.totalCardCount{
+    color: black;
+    font-size: 23px;
+    font-weight: bold;
+    margin-left: 102px;
+    margin-top: 29px;
+}
+.total{
+    color: gray;
+    font-size: 11px;
+    margin-top: -17px;
+    margin-left: 102px;
+}
+
+.completedCard{
+    color: rgb(0, 0, 0);
+    margin-left: 20px;
+    border-radius: 11px;
+    background-color: white;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+    border: 1px solid #EAEAEA;
+    height: 95px;
+    width: 210px;
+    margin-top: 15px;
+}
+.completedCardCount{
+    color: black;
+    font-size: 23px;
+    font-weight: bold;
+    margin-left: 102px;
+    margin-top: 29px;
+}
+.completed{
+    color: gray;
+    font-size: 11px;
+    margin-top: -17px;
+    margin-left: 102px;
+}
+
+.incompleteCard{
+    color: rgb(0, 0, 0);
+    margin-left: 20px;
+    border-radius: 11px;
+    background-color: white;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+    border: 1px solid #EAEAEA;
+    height: 95px;
+    width: 210px;
+    margin-top: 15px;
+}
+.incompleteCardCount{
+    color: black;
+    font-size: 23px;
+    font-weight: bold;
+    margin-left: 102px;
+    margin-top: 29px;
+}
+.incomplete{
+    color: gray;
+    font-size: 11px;
+    margin-top: -17px;
+    margin-left: 102px;
+}
+
+.messageCard{
+    color: rgb(0, 0, 0);
+    margin-left: 20px;
+    border-radius: 11px;
+    background-color: white;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+    border: 1px solid #EAEAEA;
+    height: 95px;
+    width: 210px;
+    margin-top: 15px;
+}
+.message{
+    color: rgb(41, 110, 200);
+    font-size: 15px;
+    text-align: center;
+}
+.messageTwo{
+    color: gray;
+    font-size: 11px;
+    margin-top: 25px;
+    margin-left: 115px;
+}
+
+.task-card{
+    margin-left: -15px;
+    border-radius: 9px;
+    background-color: white;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+    border: 1.5px solid #EAEAEA;
+    margin-top: 30px;
+    width: 1030px;
+    height: 47px;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between; 
+    gap: 15px;
+}
+.delete-btn{
+    margin-right: 10px;
+    font-size: 13px;
+    color: red;
+}
+.complete-btn{
+    height: 20px;
+    width: 60px;
+    background-color: white;
+    border-radius: 50px;
+    text-align: center;
+    border: none;
+}
+.task-note-input{
+    margin-top: 20px;
+
+}
+.note-btn{
+    color: green;
+    height: 15px;
+    width: 20px;
+    background-color: white;
+    border: none;
+    font-weight: bold;
+    font-size: 25px;
+    text-align: center;
+}
+
+
+
+
+span{
+    color:#4a1998
+}
+.myName{
+    color: gray;
+    font-size: 15px;
+    text-align: center;
+}
